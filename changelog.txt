@@ -1,4 +1,9 @@
 ---------------------------------------------------------------------------------------------------
+Version: 2.1.27
+Date: 2026-11-03
+  Bugfixes:
+    - Fix crash when creating a new spawn with shared power or shared chests enabled (LuaEntity::minable is now read only, use minable_flag instead). Thank you to Poopfish for the report and fix!
+---------------------------------------------------------------------------------------------------
 Version: 2.1.26
 Date: 2026-10-23
   Features:

@@ -66,7 +66,7 @@ function CreateSpecialPole(surface, position)
         force="neutral"
     }
     pole.destructible = false
-    pole.minable = false
+    pole.minable_flag = false
     pole.rotatable = false
     return pole
 end
@@ -83,7 +83,7 @@ function CreateSharedChest(surface, position)
         force="neutral"
     }
     chest.destructible = false
-    chest.minable = false
+    chest.minable_flag = false
     chest.rotatable = false
 
     TemporaryHelperText(
